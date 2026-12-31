@@ -211,7 +211,17 @@
     border-radius:50%;left:-200px;bottom:-280px;pointer-events:none}
   .final .wrap{position:relative;z-index:1;max-width:760px}
   .final .hero-ctas{justify-content:center}
+  /* textos legais */
+  .legal{background:var(--papel);padding-top:clamp(2.6rem,6vw,4rem)}
+  .legal .wrap{max-width:860px}
+  .legal h2{font-size:clamp(1.55rem,3.6vw,2.1rem)}
+  .legal h3{margin-top:1.6rem}
+  .legal p,.legal li{font-size:.98rem}
+  .legal ul{padding-left:1.25rem;margin:0 0 1rem}
+  .legal .atualizado{font-weight:700;color:#5b4230}
   footer{background:var(--marrom);color:var(--creme);padding:2.6rem 0 6.5rem;font-size:.95rem}
+  footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:1.2rem 0}
+  footer nav a{font-weight:800;display:inline-flex;align-items:center;min-height:44px}
   footer a{color:var(--coral-claro)}
   @media(min-width:761px){footer{padding-bottom:2.6rem}}
 
@@ -632,13 +642,53 @@
     </div>
   </section>
 
+  <!-- TEXTOS LEGAIS -->
+  <section class="legal" aria-labelledby="legal-titulo">
+    <div class="wrap">
+      <p class="eyebrow" style="color:var(--terracota)">Compra transparente</p>
+      <h2 id="legal-titulo">Termos, reembolso e privacidade</h2>
+      <p class="atualizado">Textos vigentes para o guia Café Me Leva em Casa. Última atualização: 31 de dezembro de 2026.</p>
+
+      <h3 id="termos">Termos de uso</h3>
+      <ul>
+        <li><strong>Produto digital:</strong> o Café Me Leva em Casa é um guia em PDF. Nenhum item físico é enviado. O plano Básico (R$ 24) inclui o guia principal de 162 páginas; o plano Completo (R$ 34) inclui o mesmo guia e 7 bônus em PDFs separados, com 59 páginas.</li>
+        <li><strong>Pagamento e entrega:</strong> o pagamento é único, sem assinatura ou mensalidade, e é processado pela plataforma Wiapy. Após a confirmação, o acesso aos arquivos é enviado por e-mail e/ou disponibilizado pela plataforma. Confira se o e-mail informado na compra está correto e verifique também as caixas de spam e promoções.</li>
+        <li><strong>Uso pessoal:</strong> a compra concede uma licença pessoal, individual e intransferível para ler e imprimir o material para uso próprio. Não é permitido copiar, revender, compartilhar, publicar ou distribuir os arquivos, no todo ou em parte, sem autorização prévia por escrito.</li>
+        <li><strong>Conteúdo educativo:</strong> as receitas e orientações são um ponto de partida para testes na sua cozinha. Resultados podem variar conforme café, água, equipamento e paladar. Observe as orientações de segurança dos seus equipamentos e as suas restrições alimentares ou alergias ao adaptar qualquer receita.</li>
+        <li><strong>Suporte:</strong> dúvidas sobre acesso, arquivos ou compra podem ser enviadas para <a href="mailto:cafemeleva@gmail.com">cafemeleva@gmail.com</a>.</li>
+      </ul>
+
+      <h3 id="reembolso">Garantia e reembolso — 7 dias</h3>
+      <p>Você pode desistir da compra em até <strong>7 dias corridos, contados do recebimento ou da liberação do acesso ao produto</strong>, conforme o direito de arrependimento previsto no art. 49 do Código de Defesa do Consumidor para compras realizadas fora do estabelecimento comercial. Não é necessário justificar o motivo.</p>
+      <p>Para pedir o reembolso dentro desse prazo, use o canal da plataforma de compra ou escreva para <a href="mailto:cafemeleva@gmail.com">cafemeleva@gmail.com</a>, informando o e-mail usado na compra. O valor pago será devolvido integralmente pelo meio de pagamento utilizado, observados os prazos operacionais da plataforma e da instituição financeira. Com o reembolso, o acesso ao produto poderá ser encerrado.</p>
+
+      <h3 id="privacidade">Privacidade e proteção de dados (LGPD)</h3>
+      <p>O responsável pelo tratamento dos dados relacionados a esta oferta é <strong>Thiago Romano — Café Me Leva (MEI)</strong>. Para assuntos de privacidade, o contato é <a href="mailto:cafemeleva@gmail.com">cafemeleva@gmail.com</a>.</p>
+      <ul>
+        <li><strong>Dados tratados:</strong> no checkout, a Wiapy pode coletar dados necessários à compra, como nome, e-mail, CPF e informações de pagamento. Os dados de cartão são processados pela plataforma/meio de pagamento; o Café Me Leva não armazena o número completo do cartão. Também podemos receber dados da compra, do suporte e do cumprimento de obrigações fiscais.</li>
+        <li><strong>Finalidades:</strong> processar a venda, entregar os arquivos, prestar suporte, prevenir fraudes, cumprir obrigações legais e fiscais e exercer direitos em eventuais disputas. Comunicações de marketing só serão enviadas quando houver autorização ou outra base legal aplicável, com possibilidade de cancelamento.</li>
+        <li><strong>Compartilhamento:</strong> os dados podem ser compartilhados apenas com a plataforma de venda, meios de pagamento, prestadores necessários à entrega e ao suporte e autoridades públicas, quando exigido por lei.</li>
+        <li><strong>Retenção e segurança:</strong> os dados são mantidos pelo período necessário às finalidades acima e aos prazos legais aplicáveis, com medidas razoáveis de segurança e acesso restrito.</li>
+        <li><strong>Seus direitos:</strong> você pode solicitar confirmação do tratamento, acesso, correção, anonimização, bloqueio ou eliminação de dados desnecessários ou excessivos, portabilidade quando aplicável, informação sobre compartilhamentos e revogação do consentimento, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Faça a solicitação pelo e-mail de suporte; poderemos pedir informações para confirmar a sua identidade.</li>
+        <li><strong>Cookies:</strong> esta página não utiliza cookies próprios de publicidade nem ferramentas próprias de análise de audiência. O checkout da Wiapy é um ambiente externo e pode usar cookies e tecnologias próprias, conforme as regras da plataforma.</li>
+      </ul>
+    </div>
+  </section>
+
 </main>
 
 <footer>
   <div class="wrap">
     <p><strong>Café Me Leva em Casa</strong> — guia prático de café em PDF, de Thiago Romano, Especialista em Cafés (<a href="https://www.instagram.com/cafemeleva/">@cafemeleva</a>).</p>
+    <p><strong>Fornecedor:</strong> Thiago Romano — Café Me Leva (MEI).<br>
+    <strong>Suporte:</strong> <a href="mailto:cafemeleva@gmail.com">cafemeleva@gmail.com</a> · Instagram <a href="https://www.instagram.com/cafemeleva/">@cafemeleva</a></p>
     <p>Produto digital: nenhum item físico é enviado. Básico R$ 24 (guia principal, 162 páginas) · Completo R$ 34 (o mesmo guia + 7 bônus em PDFs separados, 59 páginas) · garantia de 7 dias corridos do recebimento/acesso, pela plataforma de compra.</p>
-    <p>Dúvidas sobre o guia? Fale com a gente pelo Instagram <a href="https://www.instagram.com/cafemeleva/">@cafemeleva</a>.</p>
+    <nav aria-label="Informações legais">
+      <a href="#termos">Termos de uso</a>
+      <a href="#reembolso">Garantia e reembolso</a>
+      <a href="#privacidade">Privacidade e LGPD</a>
+    </nav>
+    <p>© 2026 Café Me Leva. Todos os direitos reservados.</p>
   </div>
 </footer>
 
@@ -648,12 +698,13 @@
 </nav>
 
 <!--
-  CONFORMIDADE — NÃO PUBLICAR SEM COMPLETAR (ver CHECKLIST-THIAGO.md, passos 6, 9 e 10):
-  1) identificação do fornecedor no rodapé (nome e CPF ou CNPJ, endereço e contato
-     de suporte — Decreto nº 7.962/2013, art. 2º);
-  2) links de termos de uso, política de reembolso (7 dias) e aviso de privacidade/LGPD;
-  3) e-mail de suporte divulgado (hoje o rodapé só traz o Instagram).
-  Nenhum desses dados foi inventado nesta página: entram com os dados reais do Thiago.
+  CONFORMIDADE — RODAPÉ LEGAL PREPARADO EM 31/12/2026, AINDA NÃO PUBLICADO NESTA VERSÃO.
+  Já incluídos: fornecedor Thiago Romano — Café Me Leva (MEI), suporte
+  cafemeleva@gmail.com, termos de uso, garantia/reembolso de 7 dias (CDC)
+  e privacidade/LGPD em seções próprias, com links no rodapé.
+  FALTA ANTES DE PUBLICAR ESTA VERSÃO: inserir CNPJ do MEI e endereço físico
+  do fornecedor informados pelo Thiago (Decreto nº 7.962/2013, art. 2º).
+  Não inventar esses dados. Ver CHECKLIST-THIAGO.md, passos 6, 9 e 10.
 -->
 </body>
 </html>
